@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Streamflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="nav">
+    <h1 id="logo">STREAMFLIX</h1>
+    <div id="controls">
+        <input id="search" type="text" placeholder="Search titles...">
+        <select id="genreSelect">
+            <option value="all">All Genres</option>
+        </select>
+    </div>
+</nav>
+
+<header id="hero"></header>
+
+<main id="wrapper">
+    <section id="myListRow">
+        <h3>My List</h3>
+        <div id="myListCards" class="cards"></div>
+    </section>
+
+    <div id="genreRows"></div>
+
+    <p id="noResults">No titles match your search.</p>
+</main>
+
+<div id="pop">
+    <div id="view"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
